@@ -1,0 +1,19 @@
+Put your songs in this folder: the "music" folder inside the meddowrun game folder,
+right next to project.godot. On your phone that is wherever you unzipped the game,
+for example:  Internal storage / meddowrun / music
+Songs in folders inside this one are found too.
+
+Godot can play .mp3, .ogg and .wav only. Songs saved from YouTube Music are often
+.m4a, .opus or .webm; Godot can't play those, so convert them to .mp3 first
+(any free audio converter app works).
+
+The title screen shows a line saying how many songs the game found, where, and how
+many it matched to an area by name. Names only need to be close: "Bloom.mp3",
+"GLUMLOT - Bloom.mp3" and "01 bloom (official).mp3" all match "Bloom". Songs that
+match no area by name still play, in any area whose own songs weren't found.
+
+If this folder doesn't work for you, the game also looks in a folder called
+"Meddowrun" inside your phone's Music, Download or Documents folder.
+
+(The .gdignore file here stops the Godot editor from importing every song, which is
+slow on a phone. The game reads the songs straight from the folder.)

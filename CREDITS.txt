@@ -1,0 +1,19 @@
+MEDDOWRUN
+A fan tribute to GLUMLOT's The Fold. Made by Emmanuel. Not affiliated with GLUMLOT.
+
+Furniture
+  This work is based on "Midcentury Modern Couch Set"
+  (https://sketchfab.com/3d-models/midcentury-modern-couch-set-36b76ef084f54ff39db5d8097e8fe39b)
+  by beeclark (https://sketchfab.com/beeclark)
+  licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/).
+  Changes: split into separate pieces (couch, lounge chair, coffee table, floor lamp,
+  shag rug), resized, and recoloured with flat 1970s colours in place of the original
+  textures.
+
+Townspeople, cloaked figure, pod shelf and other furniture
+  From model files Emmanuel supplied (Citizen NPC, the room scene OBJ, Self_13).
+  The townspeople were given a skeleton and arms-down pose so they can walk, sit and wave.
+
+Voices
+  Piper (rhasspy, piper-tts) with its LibriTTS model, trained on LibriTTS
+  (openslr.org/60, CC BY 4.0, by Zen et al., from LibriVox public domain audiobooks).

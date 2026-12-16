@@ -1,0 +1,100 @@
+{
+ "01": {
+  "height": 1.787,
+  "hip": 0.894,
+  "tris": 2376,
+  "bytes": 300684,
+  "look": "05MANBODY"
+ },
+ "02": {
+  "height": 1.701,
+  "hip": 0.851,
+  "tris": 1899,
+  "bytes": 246096,
+  "look": "02GBODY"
+ },
+ "03": {
+  "height": 1.783,
+  "hip": 0.891,
+  "tris": 1722,
+  "bytes": 231208,
+  "look": "06MAN"
+ },
+ "04": {
+  "height": 1.809,
+  "hip": 0.904,
+  "tris": 2325,
+  "bytes": 284528,
+  "look": "01MANBODY"
+ },
+ "05": {
+  "height": 1.701,
+  "hip": 0.85,
+  "tris": 2576,
+  "bytes": 327284,
+  "look": "07MANBODY"
+ },
+ "06": {
+  "height": 1.789,
+  "hip": 0.895,
+  "tris": 1695,
+  "bytes": 231288,
+  "look": "09MANBODY"
+ },
+ "07": {
+  "height": 1.694,
+  "hip": 0.847,
+  "tris": 1970,
+  "bytes": 303476,
+  "look": "10MANBODY -"
+ },
+ "08": {
+  "height": 1.763,
+  "hip": 0.881,
+  "tris": 1516,
+  "bytes": 250720,
+  "look": "111MANBODY"
+ },
+ "09": {
+  "height": 1.685,
+  "hip": 0.843,
+  "tris": 1544,
+  "bytes": 220832,
+  "look": "12MANBODY"
+ },
+ "10": {
+  "height": 1.789,
+  "hip": 0.894,
+  "tris": 1750,
+  "bytes": 244108,
+  "look": "13MAN"
+ },
+ "11": {
+  "height": 1.796,
+  "hip": 0.898,
+  "tris": 1387,
+  "bytes": 227324,
+  "look": "14MANBODY"
+ },
+ "12": {
+  "height": 1.763,
+  "hip": 0.882,
+  "tris": 1816,
+  "bytes": 282888,
+  "look": "15MANBODY -"
+ },
+ "13": {
+  "height": 1.66,
+  "hip": 0.83,
+  "tris": 1584,
+  "bytes": 250164,
+  "look": "16MAN"
+ },
+ "14": {
+  "height": 1.691,
+  "hip": 0.846,
+  "tris": 1701,
+  "bytes": 244432,
+  "look": "08MANBODY"
+ }
+}
